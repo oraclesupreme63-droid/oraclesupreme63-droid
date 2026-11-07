@@ -1,111 +1,60 @@
-# Hi, I'm Sebastián Caballero 👋
+# Hi, I'm Sebastián Caballero Horta 👋
 
-I'm a Computer Systems Engineering student from Mexico specializing in backend development with Python.
+I'm a Computer Systems Engineering student from Zapopan, Mexico, working
+toward becoming a Full Stack Developer with a strong Python backend foundation.
 
-I'm passionate about building reliable backend systems, designing REST APIs, working with relational databases, and continuously improving my software engineering skills through practical projects.
+I learn by building real projects, documenting the decisions behind them and
+testing whether they solve an actual problem.
 
-My goal is to build a strong foundation in backend engineering before specializing in scalable systems, cloud technologies, and data-driven applications.
+## 🏎 What I'm building now
 
----
+### [RaceOps](https://github.com/oraclesupreme63-droid/RACEOPS)
 
-# 🚀 Current Focus
+RaceOps is a research-driven operations and performance platform for small
+karting and grassroots motorsport teams. Its goal is to preserve the reasoning
+chain around a session:
 
-I'm currently focusing on developing professional backend skills, including:
+`context → feedback → analysis → decision → action → result`
 
-- Python
-- FastAPI
-- Flask
-- SQL & PostgreSQL
-- REST API Development
-- SQLAlchemy
-- Git & GitHub
-- Backend Architecture
-- Clean Code
-- Software Design Fundamentals
-- Technical English
+It is designed to complement tools such as AiM RaceStudio and MyChron, not
+replace them. The public repository currently contains the tested technical
+foundation and the product documentation; the first complete product workflow
+is the next development stage.
 
----
+**Current stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, Alembic, Docker,
+pytest and GitHub Actions.
 
-# 💻 What I'm Building
+## 🛠 Current toolkit
 
-I enjoy creating projects that simulate real-world backend applications, such as:
+- **Backend:** Python, FastAPI, REST APIs, SQLAlchemy
+- **Data:** PostgreSQL, SQL
+- **Engineering:** Docker, pytest, Git, GitHub Actions
+- **Frontend path:** HTML, CSS, JavaScript, React and Node.js
+- **Communication:** Spanish (native) and English for technical work
 
-- REST APIs with FastAPI
-- Product and Inventory Management Systems
-- Task Management APIs
-- Authentication and Authorization Systems
-- Database-driven Applications
-- Backend Services with PostgreSQL
-- Personal Portfolio Projects
+## 🎯 Direction
 
-Every project is an opportunity to improve my code quality, architecture, and problem-solving skills.
+My immediate goal is to begin my professional career in software development,
+contribute to meaningful products and keep strengthening the fundamentals:
+maintainable code, testing, databases, API design and software architecture.
 
----
+Long term, I want to connect software engineering with motorsport technology,
+performance analysis and vehicle data systems.
 
-# 🛠 Tech Stack
+## 📚 Currently learning
 
-## Languages
+- Building complete FastAPI application workflows
+- Authentication, authorization and secure API design
+- PostgreSQL data modeling and migrations
+- Testing and continuous integration
+- Frontend fundamentals for end-to-end products
+- Professional technical English
 
-- Python
-- SQL
+## 📫 Let's connect
 
-## Backend
+- [Personal portfolio](https://oraclesupreme63-droid.github.io/Own_-Page/)
+- [LinkedIn](https://www.linkedin.com/in/sebastian-caballero-horta-93189a24b/)
+- [RaceOps repository](https://github.com/oraclesupreme63-droid/RACEOPS)
 
-- FastAPI
-- Flask
-- REST APIs
-- SQLAlchemy
-
-## Databases
-
-- PostgreSQL
-- SQLite
-
-## Tools
-
-- Git
-- GitHub
-- Postman
-
----
-
-# 🎯 Professional Goal
-
-My objective is to start my professional career as a Python Backend Developer, contributing to meaningful projects while learning from experienced engineers.
-
-I enjoy solving problems through clean, maintainable code and continuously expanding my knowledge of backend technologies and software engineering best practices.
-
----
-
-# 🏎 Long-Term Vision
-
-One of my long-term ambitions is to combine backend development with motorsport technology.
-
-I aim to develop software for:
-
-- Race operations
-- Telemetry data processing
-- Performance analytics
-- Vehicle data systems
-- Engineering dashboards
-- Motorsport software tools
-
-My priority, however, is to first become a strong backend engineer capable of building reliable and scalable software.
-
----
-
-# 📚 Currently Learning
-
-- Advanced FastAPI
-- PostgreSQL
-- Docker
-- Unit Testing
-- Backend Design Patterns
-- Software Architecture
-- Professional English
-
----
-
-# 📫 Let's Connect
-
-I'm always interested in learning, collaborating on backend projects, and connecting with other developers.
+I'm interested in learning, collaborating and connecting with people who build
+backend systems, full-stack products or motorsport technology.
