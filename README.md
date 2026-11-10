@@ -29,7 +29,7 @@ pytest and GitHub Actions.
 - **Backend:** Python, FastAPI, REST APIs, SQLAlchemy
 - **Data:** PostgreSQL, SQL
 - **Engineering:** Docker, pytest, Git, GitHub Actions
-- **Frontend path:** HTML, CSS, JavaScript, React and Node.js
+- **Frontend path:** HTML, CSS, JavaScript.
 - **Communication:** Spanish (native) and English for technical work
 
 ## 🎯 Direction
