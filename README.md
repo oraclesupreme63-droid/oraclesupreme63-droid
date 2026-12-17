@@ -1,60 +1,62 @@
 # Hi, I'm Sebastián Caballero Horta 👋
 
-I'm a Computer Systems Engineering student from Zapopan, Mexico, working
-toward becoming a Full Stack Developer with a strong Python backend foundation.
+Computer Systems Engineering student focused on **Python backend development**.
 
-I learn by building real projects, documenting the decisions behind them and
-testing whether they solve an actual problem.
+I build API-driven applications with **FastAPI, PostgreSQL, SQLAlchemy, Docker and automated testing**, with an emphasis on maintainable code, clear domain rules and reliable backend behaviour.
 
-## 🏎 What I'm building now
+My main technical interest is connecting backend engineering with **motorsport software, operational data and performance systems**.
+
+## 🏎 Featured project — RaceOps
 
 ### [RaceOps](https://github.com/oraclesupreme63-droid/RACEOPS)
 
-RaceOps is a research-driven operations and performance platform for small
-karting and grassroots motorsport teams. Its goal is to preserve the reasoning
-chain around a session:
+RaceOps is a research-driven operations and performance platform for small karting and grassroots motorsport teams. It preserves the reasoning chain around a session:
 
 `context → feedback → analysis → decision → action → result`
 
-It is designed to complement tools such as AiM RaceStudio and MyChron, not
-replace them. The public repository currently contains the tested technical
-foundation and the product documentation; the first complete product workflow
-is the next development stage.
+It is designed to complement tools such as AiM RaceStudio and MyChron rather than replace professional telemetry systems.
 
-**Current stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, Alembic, Docker,
-pytest and GitHub Actions.
+**Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, Alembic, Docker, pytest, Ruff, mypy and GitHub Actions.
+
+**Engineering work includes:** authentication, role-based access control, team isolation, API design, database migrations, automated tests, CI and technical documentation.
 
 ## 🛠 Current toolkit
 
 - **Backend:** Python, FastAPI, REST APIs, SQLAlchemy
 - **Data:** PostgreSQL, SQL
 - **Engineering:** Docker, pytest, Git, GitHub Actions
-- **Frontend path:** HTML, CSS, JavaScript.
+- **Foundations:** HTTP, API design, authentication, testing and database modelling
 - **Communication:** Spanish (native) and English for technical work
+
+## 🔨 Other work
+
+### [SalaFlow](https://github.com/oraclesupreme63-droid/react-fastapi-memory)
+
+Meeting-room booking application built with FastAPI, React and SQLite. Its backend handles authentication, permissions and conflict-safe reservations, including concurrent booking requests.
+
+### [Personal portfolio](https://oraclesupreme63-droid.github.io/Own_-Page/)
+
+A simple GitHub Pages portfolio used to present my projects and technical direction.
+
+## 📚 Currently improving
+
+- FastAPI application architecture
+- Authentication, authorisation and secure API design
+- PostgreSQL modelling and migrations
+- Testing and continuous integration
+- Git/GitHub collaboration and open-source workflows
+- Professional technical English
 
 ## 🎯 Direction
 
-My immediate goal is to begin my professional career in software development,
-contribute to meaningful products and keep strengthening the fundamentals:
-maintainable code, testing, databases, API design and software architecture.
+My immediate goal is to begin my professional career as a **Python backend developer**, contribute to real software products and continue strengthening software engineering fundamentals.
 
-Long term, I want to connect software engineering with motorsport technology,
-performance analysis and vehicle data systems.
+Long term, I want to apply backend engineering to motorsport technology, telemetry-related systems and performance analysis.
 
-## 📚 Currently learning
+## 📫 Connect
 
-- Building complete FastAPI application workflows
-- Authentication, authorization and secure API design
-- PostgreSQL data modeling and migrations
-- Testing and continuous integration
-- Frontend fundamentals for end-to-end products
-- Professional technical English
-
-## 📫 Let's connect
-
-- [Personal portfolio](https://oraclesupreme63-droid.github.io/Own_-Page/)
 - [LinkedIn](https://www.linkedin.com/in/sebastian-caballero-horta-93189a24b/)
-- [RaceOps repository](https://github.com/oraclesupreme63-droid/RACEOPS)
+- [Personal portfolio](https://oraclesupreme63-droid.github.io/Own_-Page/)
+- [RaceOps](https://github.com/oraclesupreme63-droid/RACEOPS)
 
-I'm interested in learning, collaborating and connecting with people who build
-backend systems, full-stack products or motorsport technology.
+I'm interested in backend engineering, open-source collaboration and software projects where reliability and clear technical decisions matter.
